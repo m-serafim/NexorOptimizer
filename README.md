@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/nexor-dashboard.png" alt="Nexor Optimizer" width="700"/>
+  <img src="docs/screenshots/nexor-site---home-page.png" alt="Nexor Optimizer" width="700"/>
 </p>
 
 <h1 align="center">Nexor Optimizer</h1>
@@ -115,7 +115,7 @@ Nexor comes with 5 beautiful color themes:
 
 ## ❓ Support
 
-If you encounter any issues or have questions, please reach out via our [official website](https://nexor-optimizer.vercel.app/).
+If you encounter any issues or have questions, please reach out via our [official website](https://www.nexor-optimizer.xyz/).
 
 ---
 
