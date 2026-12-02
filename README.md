@@ -12,7 +12,7 @@
   <a href="https://github.com/m-serafim/NexorOptimizer/releases/latest"><img src="https://img.shields.io/github/v/release/m-serafim/NexorOptimizer?style=for-the-badge&color=1990FE&label=Latest%20Version" alt="Latest Release"/></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Platform"/>
   <img src="https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8"/>
-  <img src="https://img.shields.io/badge/license-Proprietary-EF4444?style=for-the-badge" alt="License"/>
+  <img src="https://img.shields.io/badge/price-100%25%20Free-10B981?style=for-the-badge" alt="100% Free"/>
 </p>
 
 ---
@@ -35,21 +35,17 @@
 
 ## 📸 Screenshots
 
-| Main Window | License Activation |
+| Main Window | Preview |
 |---|---|
-| ![Main Window](docs/screenshots/nexor-homepage.png) | ![License Activation](docs/screenshots/nexor-activation-window.png) |
+| ![Main Window](docs/screenshots/nexor-homepage.png) | ![Preview](docs/screenshots/nexor-preview.png) |
 
-| System Tray Menu | Preview |
+| System Tray Menu | Update Complete |
 |---|---|
-| ![System Tray](docs/screenshots/nexor---system-tray-app.png) | ![Preview](docs/screenshots/nexor-preview.png) |
+| ![System Tray](docs/screenshots/nexor---system-tray-app.png) | ![Update Complete](docs/screenshots/nexor---update-complete.png) |
 
 | Update Available | Updating |
 |---|---|
 | ![Update Available](docs/screenshots/nexor---update-available-notification.png) | ![Updating](docs/screenshots/nexor---updating-version.png) |
-
-| Update Complete | |
-|---|---|
-| ![Update Complete](docs/screenshots/nexor---update-complete.png) | |
 
 ---
 
@@ -65,11 +61,10 @@
 
 ## 📥 Download & Installation
 
-1. Go to the [**Releases**](https://github.com/m-serafim/NexorOptimizer/releases/latest) page and download `Nexor.exe`.
-2. Run `Nexor.exe` — no installation required, it's a standalone executable!
-3. Enter your license key when prompted to unlock the full features.
+1. Go to the [**Releases**](https://github.com/m-serafim/NexorOptimizer/releases/latest) page and download `Nexor.zip` (or download directly from the [official website](https://nexor-optimizer.vercel.app/)).
+2. Extract `Nexor.exe` and run it — no installation, `.NET` runtime, or license key required!
 
-> **Need a license?** You can purchase a lifetime license key at our [official website](https://nexor-optimizer.vercel.app/).
+> **100% Free:** Nexor Optimizer is completely free to download and use — no license keys, accounts, or subscriptions needed.
 
 ---
 
@@ -120,5 +115,5 @@ If you encounter any issues or have questions, please reach out via our [officia
 ---
 
 <p align="center">
-  <sub>Proprietary — all rights reserved.</sub>
+  <sub>Free to download and use · © Nexor Optimizer</sub>
 </p>
