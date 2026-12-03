@@ -2,10 +2,10 @@
   <img src="docs/screenshots/nexor-site---home-page.png" alt="Nexor Optimizer" width="700"/>
 </p>
 
-<h1 align="center">Nexor Optimizer</h1>
+<h1 align="center">Nexor Optimizer v1.1</h1>
 
 <p align="center">
-  <strong>A modern Windows optimization tool</strong> that boosts performance, cleans up junk, manages processes, and applies system tweaks — all from a sleek dark-themed interface.
+  <strong>Modern Windows optimization crafted with iOS-grade fluidity</strong> — now split into an ultra-light <strong>~1.1 MB Nexor Optimizer</strong> for everyday speed and an independent <strong>zero-dependency Nexor Fresh Install</strong> engine for bare-metal setups.
 </p>
 
 <p align="center">
@@ -17,19 +17,31 @@
 
 ---
 
-## ✨ Features
+## 📥 Dual-Executable Downloads
 
-- **⚡ PC Boost** — One-click optimization that cleans temp files, flushes DNS, clears memory, and applies performance tweaks
-- **🔧 Performance Tweaks** — Toggle registry-based optimizations (gaming mode, visual effects, network, privacy, and more)
-- **🧹 Cleanup** — Deep scan and removal of temp files, browser caches, logs, and Windows junk
-- **📊 Process Manager** — View and kill running processes with resource usage details
-- **🛡️ Health Check** — Comprehensive system security audit with actionable recommendations
-- **🆕 Fresh Setup** — Automated post-install setup covering Windows updates, driver updates, vendor hardware scan, and system cleanup
-- **📈 System Monitoring** — Real-time CPU, RAM, and disk usage in the sidebar
-- **🌍 Multi-language** — English and Portuguese support
-- **🎨 Themes** — Multiple color themes (Midnight, Ocean, Forest, Sunset, Purple)
-- **🔄 Auto-Update** — Background update checking with one-click install
-- **🤖 Smart Auto Boost** — Intelligent memory-threshold-based optimization that triggers automatically
+Nexor v1.1 separates daily optimization from bare-metal post-format provisioning so you get the best of both worlds:
+
+| Package | Executable | Size | Purpose |
+|---|---|---|---|
+| **[`Nexor.zip`](https://github.com/m-serafim/NexorOptimizer/releases/latest/download/Nexor.zip)** | `Nexor.exe` | **~1.1 MB ZIP** (~3.8 MB EXE) | **Daily Optimizer** — Ultra-light single-file app with all 9 modules, Control Center, `Ctrl+K` Spotlight, and Smart Auto Boost. |
+| **[`NexorFreshInstall.zip`](https://github.com/m-serafim/NexorOptimizer/releases/latest/download/NexorFreshInstall.zip)** | `NexorFreshInstall.exe` | **~68 MB Standalone** | **Fresh Install Engine** — 100% self-contained zero-dependency executable that runs on a freshly formatted Windows PC with **nothing** installed. |
+
+> **Tip:** Inside lightweight `Nexor.exe`, the **Fresh Install** page can still download and launch `NexorFreshInstall.exe` automatically on-demand or export a standalone copy directly to your USB drive!
+
+---
+
+## ✨ 9 Core Modules & Features
+
+- **🎛️ Dashboard, Sparklines & Control Center** — Live 24-sample CPU & Memory sparklines, 1-Click PC Boost with quantified MB freed, Power Plan switcher (Ultimate / Eco), Game Mode toggle, and 1-Click Restore Point creator.
+- **⌘ `Ctrl+K` Spotlight Command Bar** — Instant keyboard-first navigation across every module, optimization action, and live color theme.
+- **🚀 Startup Apps Manager *(New in v1.1)*** — Non-destructive Windows Task-Manager-compatible `StartupApproved` registry toggles across `HKCU`/`HKLM` Run keys and Startup folders with boot-impact scoring.
+- **🌐 Network & DNS Optimizer *(New in v1.1)*** — Live rolling ping & jitter monitor, parallel DNS latency benchmark (Cloudflare, Google, Quad9, OpenDNS, AdGuard), Low-Ping Nagle TCP gaming mode, and 1-click network stack repair.
+- **📦 Apps & Bloatware Uninstaller *(New in v1.1)*** — Remove 22 preinstalled Windows 10/11 Appx bloatware packages (Copilot, Cortana, Clipchamp, Bing, Xbox overlays) plus full Win32 program uninstaller.
+- **🧹 Deep Cleanup & Large File Scanner *(Upgraded in v1.1)*** — Multi-profile Chromium/Firefox caches, GPU/DirectX shader caches, Delivery Optimization, plus an instant `>100 MB` / `>500 MB` / `>1 GB` large file finder.
+- **📊 Process Manager & RAM Trimmer** — Native Win32 icons, instant search, working-set RAM trimming (`EmptyWorkingSet`) without closing apps, and process termination.
+- **🔧 57+ Performance Tweaks** — Reversible registry tweaks across Gaming, Privacy, Network, UI responsiveness, and Power presets.
+- **🛡️ 60fps Health Check** — Animated circular score gauge auditing 8 critical security, storage, startup, and update metrics.
+- **💿 Standalone Fresh Install** — Automated cumulative Windows Updates, WHQL & vendor hardware driver scanner (NVIDIA, AMD, Intel, Realtek), and cleanup with automatic multi-reboot logon task resume.
 
 ---
 
@@ -43,77 +55,32 @@
 |---|---|
 | ![System Tray](docs/screenshots/nexor---system-tray-app.png) | ![Update Complete](docs/screenshots/nexor---update-complete.png) |
 
-| Update Available | Updating |
+---
+
+## 🎨 Live Color Themes
+
+Switch instantaneously between 5 curated palettes in English or Portuguese:
+
+| Theme | Palette |
 |---|---|
-| ![Update Available](docs/screenshots/nexor---update-available-notification.png) | ![Updating](docs/screenshots/nexor---updating-version.png) |
+| 🌑 **Midnight** | Deep navy `#010515` + Electric Blue `#1990FE` |
+| 🌊 **Ocean** | Abyssal slate + Cyan `#06B6D4` |
+| 🌲 **Forest** | Deep pine + Emerald `#10B981` |
+| 🌅 **Sunset** | Warm obsidian + Amber Orange `#F97316` |
+| 💜 **Purple** | Cosmic indigo + Vibrant Violet `#A855F7` |
 
 ---
 
 ## 💻 System Requirements
 
-| Requirement | Details |
-|---|---|
-| **Operating System** | Windows 10 or Windows 11 |
-| **Architecture** | x64 |
-| **Internet** | Required for downloading updates and drivers |
-
----
-
-## 📥 Download & Installation
-
-1. Go to the [**Releases**](https://github.com/m-serafim/NexorOptimizer/releases/latest) page and download `Nexor.zip` (or download directly from the [official website](https://nexor-optimizer.vercel.app/)).
-2. Extract `Nexor.exe` and run it — no installation, `.NET` runtime, or license key required!
-
-> **100% Free:** Nexor Optimizer is completely free to download and use — no license keys, accounts, or subscriptions needed.
-
----
-
-## 🚀 Getting Started
-
-### Dashboard
-The main view gives you a quick overview of your system's health. Click the **"Quick Boost"** button for immediate optimization.
-
-### PC Boost
-Apply custom performance tweaks tailored to your needs — gaming, privacy, network, and more. Toggle individual tweaks on/off to suit your workflow.
-
-### System Cleanup
-Free up valuable disk space by removing unnecessary files. Nexor scans temp files, browser caches, Windows logs, and more.
-
-### Fresh Setup
-If you recently reinstalled Windows, use this feature to fully automate the tedious process of installing updates and drivers. Two modes are available:
-- **Express Mode** — Runs the full pipeline automatically
-- **Custom Mode** — Choose and reorder individual steps to your preference
-
-> **Note:** Run Nexor as Administrator for the Fresh Setup feature.
-
-### Health Check
-Run a comprehensive security audit of your system. Nexor checks 8 key areas and provides actionable recommendations to improve your security posture.
-
-### Smart Auto Boost
-Enable automatic optimization that triggers when your system's memory usage exceeds a configurable threshold. Set it and forget it.
-
----
-
-## 🎨 Themes
-
-Nexor comes with 5 beautiful color themes:
-
-| Theme | Description |
-|---|---|
-| 🌑 **Midnight** | Default dark theme |
-| 🌊 **Ocean** | Cool blue tones |
-| 🌲 **Forest** | Nature-inspired greens |
-| 🌅 **Sunset** | Warm orange gradients |
-| 💜 **Purple** | Vibrant purple accents |
-
----
-
-## ❓ Support
-
-If you encounter any issues or have questions, please reach out via our [official website](https://www.nexor-optimizer.xyz/).
+| Requirement | `Nexor.exe` (Optimizer) | `NexorFreshInstall.exe` (Fresh Install) |
+|---|---|---|
+| **Operating System** | Windows 10 / Windows 11 (x64) | Windows 10 / Windows 11 (x64) |
+| **Dependencies** | .NET 8 Desktop Runtime | **None (100% Self-Contained)** |
+| **License** | 100% Free | 100% Free |
 
 ---
 
 <p align="center">
-  <sub>Free to download and use · © Nexor Optimizer</sub>
+  <sub>100% Free to download and use · <a href="https://www.nexor-optimizer.xyz/">Official Website</a> · © Nexor Optimizer</sub>
 </p>
