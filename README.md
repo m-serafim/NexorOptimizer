@@ -2,10 +2,10 @@
   <img src="docs/screenshots/nexor-site---home-page.png" alt="Nexor Optimizer" width="700"/>
 </p>
 
-<h1 align="center">Nexor Optimizer v1.1</h1>
+<h1 align="center">Nexor Optimizer v1.2</h1>
 
 <p align="center">
-  <strong>Modern Windows optimization crafted with iOS-grade fluidity</strong> — now split into an ultra-light <strong>~1.1 MB Nexor Optimizer</strong> for everyday speed and an independent <strong>zero-dependency Nexor Fresh Install</strong> engine for bare-metal setups.
+  <strong>Modern Windows optimization crafted with iOS-grade fluidity</strong> — split into an ultra-light <strong>~1.1 MB Nexor Optimizer</strong> for everyday speed and an independent <strong>zero-dependency Nexor Fresh Install</strong> engine for bare-metal setups.
 </p>
 
 <p align="center">
@@ -19,41 +19,29 @@
 
 ## 📥 Dual-Executable Downloads
 
-Nexor v1.1 separates daily optimization from bare-metal post-format provisioning so you get the best of both worlds:
+Nexor separates daily optimization from bare-metal post-format provisioning so you get the best of both worlds:
 
 | Package | Executable | Size | Purpose |
 |---|---|---|---|
-| **[`Nexor.zip`](https://github.com/m-serafim/NexorOptimizer/releases/latest/download/Nexor.zip)** | `Nexor.exe` | **~1.1 MB ZIP** (~3.8 MB EXE) | **Daily Optimizer** — Ultra-light single-file app with all 9 modules, Control Center, `Ctrl+K` Spotlight, and Smart Auto Boost. |
+| **[`Nexor.zip`](https://github.com/m-serafim/NexorOptimizer/releases/latest/download/Nexor.zip)** | `Nexor.exe` | **~1.1 MB ZIP** (~3.8 MB EXE) | **Daily Optimizer** — Ultra-light single-file app with all 10 modules, Dynamic Island, Control Center, `Ctrl+K` Spotlight, and Smart Auto Boost. |
 | **[`NexorFreshInstall.zip`](https://github.com/m-serafim/NexorOptimizer/releases/latest/download/NexorFreshInstall.zip)** | `NexorFreshInstall.exe` | **~68 MB Standalone** | **Fresh Install Engine** — 100% self-contained zero-dependency executable that runs on a freshly formatted Windows PC with **nothing** installed. |
 
 > **Tip:** Inside lightweight `Nexor.exe`, the **Fresh Install** page can still download and launch `NexorFreshInstall.exe` automatically on-demand or export a standalone copy directly to your USB drive!
 
 ---
 
-## ✨ 9 Core Modules & Features
+## ✨ 10 Core Modules & Features
 
-- **🎛️ Dashboard, Sparklines & Control Center** — Live 24-sample CPU & Memory sparklines, 1-Click PC Boost with quantified MB freed, Power Plan switcher (Ultimate / Eco), Game Mode toggle, and 1-Click Restore Point creator.
-- **⌘ `Ctrl+K` Spotlight Command Bar** — Instant keyboard-first navigation across every module, optimization action, and live color theme.
-- **🚀 Startup Apps Manager *(New in v1.1)*** — Non-destructive Windows Task-Manager-compatible `StartupApproved` registry toggles across `HKCU`/`HKLM` Run keys and Startup folders with boot-impact scoring.
-- **🌐 Network & DNS Optimizer *(New in v1.1)*** — Live rolling ping & jitter monitor, parallel DNS latency benchmark (Cloudflare, Google, Quad9, OpenDNS, AdGuard), Low-Ping Nagle TCP gaming mode, and 1-click network stack repair.
-- **📦 Apps & Bloatware Uninstaller *(New in v1.1)*** — Remove 22 preinstalled Windows 10/11 Appx bloatware packages (Copilot, Cortana, Clipchamp, Bing, Xbox overlays) plus full Win32 program uninstaller.
-- **🧹 Deep Cleanup & Large File Scanner *(Upgraded in v1.1)*** — Multi-profile Chromium/Firefox caches, GPU/DirectX shader caches, Delivery Optimization, plus an instant `>100 MB` / `>500 MB` / `>1 GB` large file finder.
+- **🏝️ iOS Dynamic Island & `Ctrl+K` Spotlight *(New in v1.2)*** — Live activity capsule in the title bar with `BackEase` spring physics alongside an instant keyboard-first `Ctrl+K` command palette.
+- **🎮 Gaming & Latency Optimizer *(New in v1.2)*** — Sub-1ms kernel timer precision lock, automatic monitor max-Hz detector & unlocker, 1:1 raw mouse input (zero Windows acceleration curve), HAGS/Flip-Model/MMCSS switches, and per-game Dedicated GPU + High CPU priority profiles.
+- **🎛️ Dashboard, Sparklines & Control Center** — Live 24-sample CPU & Memory sparklines, 1-Click PC Boost, Bitsum-safe Power Plan Picker (preserves custom schemes like *Bitsum Highest Performance*) + 1-click `+ Ultimate` plan unlocker, Game Mode toggle, and 1-Click Restore Point creator.
+- **🚀 Startup Apps Manager** — Non-destructive Windows Task-Manager-compatible `StartupApproved` registry toggles across `HKCU`/`HKLM` Run keys and Startup folders with boot-impact scoring.
+- **🌐 Network & DNS Optimizer** — Live rolling ping & jitter monitor, parallel DNS latency benchmark (Cloudflare, Google, Quad9, OpenDNS, AdGuard), Low-Ping Nagle TCP gaming mode, and 1-click network stack repair.
+- **📦 Apps & Bloatware Uninstaller** — Remove 22 preinstalled Windows 10/11 Appx bloatware packages (Copilot, Cortana, Clipchamp, Bing, Xbox overlays) plus full Win32 program uninstaller.
+- **🧹 Deep Cleanup & Large File Scanner** — Multi-profile Chromium/Firefox caches, GPU/DirectX shader caches, Delivery Optimization, plus an instant `>100 MB` / `>500 MB` / `>1 GB` large file finder.
 - **📊 Process Manager & RAM Trimmer** — Native Win32 icons, instant search, working-set RAM trimming (`EmptyWorkingSet`) without closing apps, and process termination.
 - **🔧 57+ Performance Tweaks** — Reversible registry tweaks across Gaming, Privacy, Network, UI responsiveness, and Power presets.
-- **🛡️ 60fps Health Check** — Animated circular score gauge auditing 8 critical security, storage, startup, and update metrics.
-- **💿 Standalone Fresh Install** — Automated cumulative Windows Updates, WHQL & vendor hardware driver scanner (NVIDIA, AMD, Intel, Realtek), and cleanup with automatic multi-reboot logon task resume.
-
----
-
-## 📸 Screenshots
-
-| Main Window | Preview |
-|---|---|
-| ![Main Window](docs/screenshots/nexor-homepage.png) | ![Preview](docs/screenshots/nexor-preview.png) |
-
-| System Tray Menu | Update Complete |
-|---|---|
-| ![System Tray](docs/screenshots/nexor---system-tray-app.png) | ![Update Complete](docs/screenshots/nexor---update-complete.png) |
+- **🛡️ 60fps Health Check & Standalone Fresh Install** — Animated circular score gauge auditing 8 critical metrics + unattended multi-reboot Windows Updates & hardware driver installation.
 
 ---
 
@@ -78,6 +66,14 @@ Switch instantaneously between 5 curated palettes in English or Portuguese:
 | **Operating System** | Windows 10 / Windows 11 (x64) | Windows 10 / Windows 11 (x64) |
 | **Dependencies** | .NET 8 Desktop Runtime | **None (100% Self-Contained)** |
 | **License** | 100% Free | 100% Free |
+
+---
+
+## ⚖️ Open-Source Attribution & Legal Notice
+
+Nexor Optimizer's **Performance Tweaks** catalog incorporates open-source tweak definitions from **[Chris Titus Tech's Windows Utility (`WinUtil`)](https://winutil.christitus.com/)** ([GitHub Repository](https://github.com/ChrisTitusTech/winutil)), `Copyright (c) Chris Titus`, used under the terms of the **MIT License** (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for the full license text).
+
+*Disclaimer: Nexor Optimizer is an independent project and is not affiliated with, sponsored by, or endorsed by Chris Titus or Chris Titus Tech. Provided "AS IS", without warranty of any kind.*
 
 ---
 
